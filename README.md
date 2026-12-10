@@ -24,9 +24,18 @@ Bu notlarda finans, depo, satın alma ve insan kaynakları ekipleriyle çalış�
 
 ## Kaynak kodu ve kurulum rehberi açık olan projeler
 
+### SAP HCM · SGK Vizite
+
+[![SGK istirahat raporunun SAP devamsızlık kaydıyla ilişkisini gösteren proje kapağı.](https://raw.githubusercontent.com/Cheditte/abap-sgk-vizite/main/docs/img/vizite-cover.png)](https://github.com/Cheditte/abap-sgk-vizite/blob/main/WALKTHROUGH.tr.md)
+
+İK ekibi SGK istirahat raporlarını inceler, SAP’deki devamsızlık kayıtlarıyla karşılaştırır ve işveren bildirimini hazırlar. Deneme bilgileriyle SAP’den SGK’ya bağlantıyı kontrol ettim. Gerçek işveren hesabıyla rapor alma, devamsızlık kaydetme ve bildirim gönderme henüz doğrulanmadı.
+
+[Ekranlı rehber](https://github.com/Cheditte/abap-sgk-vizite/blob/main/WALKTHROUGH.tr.md) · [Kaynak kodu](https://github.com/Cheditte/abap-sgk-vizite)
+
+### Diğer açık kaynak araçlar
+
 | Proje | Hangi iş için kullanılabilir? |
 | --- | --- |
-| [SGK Vizite](https://github.com/Cheditte/abap-sgk-vizite) | İK ekibinin SGK istirahat raporlarını SAP devamsızlık kayıtlarıyla karşılaştırması ve işveren bildirimini hazırlaması için. Deneme bilgileriyle bağlantı kontrol edildi. Gerçek işveren hesabıyla rapor alma, devamsızlık kaydetme ve bildirim gönderme henüz doğrulanmadı. |
 | [TCMB döviz kurları](https://github.com/Cheditte/abap-tcmb-rates) | TCMB’nin yayımladığı kurları SAP’deki değerlerle karşılaştırıp seçilen kurları kaydetmek için. |
 | [SAP gelen kutusu](https://github.com/Cheditte/abap-imap-inbound) | IMAP posta kutusuna gelen iletileri ve eklerini SAP içinde işlemek için. |
 | [Netgsm SMS](https://github.com/Cheditte/abap-sms-netgsm) | SAP’den SMS hazırlamak ve gönderim öncesinde alıcıları, parça sayısını ve tahmini kredi kullanımını görmek için. |

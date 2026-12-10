@@ -24,9 +24,18 @@ These notes describe problems I worked on with finance, warehouse, purchasing an
 
 ## Projects with public source code and setup guides
 
+### SAP HCM · SGK Vizite
+
+[![Project cover showing how an SGK sick leave report relates to an SAP absence record.](https://raw.githubusercontent.com/Cheditte/abap-sgk-vizite/main/docs/img/vizite-cover.png)](https://github.com/Cheditte/abap-sgk-vizite/blob/main/WALKTHROUGH.md)
+
+HR teams can review sick leave reports from Türkiye’s Social Security Institution (SGK), compare them with SAP absence records and prepare employer notifications. I checked connectivity from SAP to SGK with synthetic credentials. Retrieving reports, writing an absence and submitting a notification with a real employer account remain unverified.
+
+[Illustrated walkthrough](https://github.com/Cheditte/abap-sgk-vizite/blob/main/WALKTHROUGH.md) · [Source code](https://github.com/Cheditte/abap-sgk-vizite)
+
+### Other open-source tools
+
 | Project | What it helps you do |
 | --- | --- |
-| [SGK Vizite](https://github.com/Cheditte/abap-sgk-vizite) | Compare sick leave reports from Türkiye’s Social Security Institution (SGK) with SAP absences and prepare an employer notification. I checked connectivity using synthetic credentials. Retrieving real reports, writing an absence and submitting a notification with an employer account remain unverified. |
 | [TCMB exchange rates](https://github.com/Cheditte/abap-tcmb-rates) | Compare rates published by Türkiye’s central bank with the values in SAP and save the selected rates. |
 | [SAP inbound mail](https://github.com/Cheditte/abap-imap-inbound) | Process incoming messages and their attachments from an IMAP mailbox in SAP. |
 | [Netgsm SMS](https://github.com/Cheditte/abap-sms-netgsm) | Prepare an SMS in SAP and preview the recipients, segment count and estimated credit use before sending. |
